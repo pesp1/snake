@@ -1,0 +1,34 @@
+/* Custom styles for the snake game */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+#gameCanvas {
+    background-color: #111827;
+    touch-action: none;
+}
+
+/* Responsive canvas */
+@media (max-width: 500px) {
+    #gameCanvas {
+        width: 300px !important;
+        height: 300px !important;
+    }
+}
+
+/* Button hover effects */
+button {
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Animation for game over */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
